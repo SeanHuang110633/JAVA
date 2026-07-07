@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"447719920d60878a","type":"text","text":"**類創建示意圖(範例中把p1 assign to p2)**\n![[Pasted image 20240128133720.png]]\n![[Pasted image 20240128133957.png]]\nP198,199","x":-1160,"y":-500,"width":700,"height":540,"color":"4"},
+		{"id":"71d33847475ac5c8","type":"text","text":"**反射 & Class類的加載**(p713)\n![[Pasted image 20240127171452.png]]\nJDK8 以後static加載到堆中的class對象(P375)\n.class文件是透過類加載器加載到堆中的，這個過程會知道類的一切，以至於可以拿到小祕密\n當new，就加載類","x":-1080,"y":140,"width":880,"height":500,"color":"6"},
+		{"id":"e5083f3c9f142886","type":"text","text":"靜態變數的內存局\n![[Pasted image 20240522142258.png]]\n現在是放在堆中的class對象(請看反射)","x":-100,"y":80,"width":962,"height":520},
+		{"id":"681cf16a00bc4539","type":"text","text":"**方法調用流程圖**(P204)\n![[Pasted image 20240128224408.png]]","x":-400,"y":-500,"width":800,"height":500,"color":"5"}
+	],
+	"edges":[]
+}

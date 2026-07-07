@@ -1,0 +1,20 @@
+{
+	"nodes":[
+		{"id":"ef6149266e28ee42","type":"text","text":"java進階","x":45,"y":-40,"width":145,"height":60,"color":"3"},
+		{"id":"fc221d1428f5348c","type":"text","text":"java基礎","x":-202,"y":-40,"width":145,"height":60,"color":"4"},
+		{"id":"ab02aeddb06f26e1","type":"text","text":"**運算符**\n-算數運算符\n-比較運算符\n-邏輯運算符\n-運算符優先級\n-原碼反碼補碼\n-標示符(自己可以命名的都算)\n\n","x":-520,"y":-90,"width":278,"height":270,"color":"4"},
+		{"id":"649085308362696a","type":"text","text":"**OOP**\n-封裝(物件的AT力場)\n-繼承(建立查找關係)\n-多態(動態綁定)\n-Object類的方法(equal, toString, hash)\n-代碼塊\n-靜態成員(屬性、代碼塊、方法)\n-單例模式(封裝、靜態方法)\n\n","x":-980,"y":-360,"width":380,"height":380,"color":"4"},
+		{"id":"a89be742e871a2d5","type":"text","text":"**循環 & 條件**\n-for\n-while\n-do while邏輯運算符\n-break continue\n-if -> else -> if else\n-switch\n\n","x":-520,"y":330,"width":278,"height":250,"color":"4"},
+		{"id":"e200f8d557ab3f88","type":"text","text":"**資料型別**\n-基本資料類型\n-引用資料類型\n-類型轉換(自動轉、強轉)\n-ASCII char的底層\n\n","x":-520,"y":-300,"width":278,"height":160,"color":"4"},
+		{"id":"b4da3e2add6efb76","type":"text","text":"**修飾符**\n-public 全\n-protetced 類包子\n-default 類包\n-private\n","x":-562,"y":-580,"width":278,"height":160,"color":"4"},
+		{"id":"aedf5e84723508e3","type":"text","text":"**對象**\n-對象創建的順序\n( 加載 > 分配地址 > 初始化(默認 > 顯式 > 構造器) )\n-對象在記憶體中布局\n-構造器(不是創建對象，是初始化對象)\n-this (這是我的東西 > \"我的\"就是this)\n-對象加載的順序(父子父父子子)\n\n","x":-1580,"y":-360,"width":500,"height":320,"color":"4"},
+		{"id":"19e36a1abd7c2d4c","type":"text","text":"**方法**\n-方法傳參(有題總錯，不同方法的作用域問題)\n-方法重載(Overload)\n-作用域(方法的作用域是獨立的，用內存圖理解)\n-可變參數(跟數組類似)\n-運算符優先級\n-原碼反碼補碼\n-標示符(自己可以命名的都算)\n\n","x":-1060,"y":120,"width":498,"height":210,"color":"4"},
+		{"id":"9a9a123eeb957f9b","type":"text","text":"**類**\n-Final (final + static 底層優化)\n-抽象類\n-接口 (特化的抽象類)\n-內部類 : 局部內部類(局部、匿名) 、成員內部類(成員、靜態)\n-枚舉(一個限制只能有哪些實例的類)\n","x":-1760,"y":65,"width":580,"height":265,"color":"4"},
+		{"id":"1caad8d49a6110b3","type":"text","text":"**其他觀念**\n-註解(常見註解、元註解)\n-\n\n","x":-1098,"y":370,"width":498,"height":210,"color":"4"},
+		{"id":"d951439b84db4065","type":"text","text":"**異常**\n與錯誤不同(JVM無法處理的)，但不處理還是會崩掉。\n-編譯異常(必須顯示處理)\n-運行異常(編譯可以不處理，但還是要處理)\n-處理方式(thows,try-catch)\n-自定義異常(extends Exception RuntimeException)\n\n","x":-1760,"y":455,"width":498,"height":210,"color":"4"},
+		{"id":"8d061437ef2de7b3","type":"text","text":"**包裝類**\n-包裝類(基本類型都有對應的)\n-自動裝箱\n+ String類(開發中常用)\n+ StringBuffer類(開發中常用)\n+ StringBuilder類(開發中常用)\n+ Math\n\n","x":-1098,"y":620,"width":498,"height":210,"color":"4"}
+	],
+	"edges":[
+		{"id":"c59e9151df5e1316","fromNode":"fc221d1428f5348c","fromSide":"right","toNode":"ef6149266e28ee42","toSide":"left"}
+	]
+}

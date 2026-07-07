@@ -1,0 +1,20 @@
+{
+  "minimal-cards-style@@cards-background@@dark": "#FFFFFF",
+  "minimal-style@@bg2@@light": "#FFFEEF",
+  "minimal-style@@base@@dark": "#A19E9E",
+  "minimal-style@@bg2@@dark": "#C2DCE5",
+  "minimal-style@@bg1@@dark": "#DBDBCE",
+  "minimal-style@@tx1@@dark": "#000000",
+  "minimal-style@@ui1@@light": "#B3AB81E3",
+  "minimal-style@@ui2@@light": "#A0C39B",
+  "minimal-style@@base@@light": "#1F521E",
+  "minimal-style@@bg1@@light": "#FFFEE8",
+  "minimal-style@@bg3@@light": "#CEE7CE",
+  "minimal-style@@ui3@@light": "#A9D0A9",
+  "minimal-style@@h1-weight": 500,
+  "minimal-style@@h1-color@@light": "#296337",
+  "minimal-style@@h1-style": "italic",
+  "minimal-style@@h1-size": "1.5em",
+  "minimal-style@@h2-color@@light": "#82BC86",
+  "minimal-style@@canvas-dot-pattern@@light": "#E5E5C6"
+}
